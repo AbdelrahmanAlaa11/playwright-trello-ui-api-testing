@@ -1,0 +1,21 @@
+{
+  "name": "playwright-ui-and-api-testing",
+  "version": "1.0.0",
+  "description": "End-to-end UI and REST API test automation for Trello, built with Playwright and TypeScript using the Page Object Model and an API client model.",
+  "main": "index.js",
+  "scripts": {
+  "test:api": "playwright test --project=api --reporter=list,html",
+  "test:ui": "playwright test --project=chromium",
+  "test:all": "playwright test",
+  "report": "playwright show-report"
+},
+  "keywords": [],
+  "author": "Abdelrahman Alaaeldin Saad Mohamed",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.65.2",
+    "@types/node": "^26.6.12",
+    "dotenv": "^18.0.10"
+  }
+}
